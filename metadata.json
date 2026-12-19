@@ -1,0 +1,6 @@
+{
+  "name": "VASTframe",
+  "description": "HTML5 video player with VAST 2.0/3.0/4.0 pre-roll, mid-roll, and post-roll ad playback, live tracking beacon inspection, and embed snippet generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
